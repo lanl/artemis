@@ -53,7 +53,7 @@ _dx = 0.000262
 
 # Run Artemis
 def run(**kwargs):
-    logger.debug("Runnning test " + __name__)
+    logger.debug("Running test " + __name__)
     arguments = [
         "parthenon/job/problem_id=" + _file_id,
         "parthenon/mesh/nx1=256",

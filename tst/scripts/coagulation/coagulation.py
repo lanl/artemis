@@ -32,7 +32,7 @@ _tlim = 3768.0
 
 # Run Artemis
 def run(**kwargs):
-    logger.debug("Runnning test " + __name__)
+    logger.debug("Running test " + __name__)
     for ii, im in enumerate(_rho0):
         arguments = [
             "parthenon/job/problem_id=" + _file_id,

@@ -38,7 +38,7 @@ _tlim = 10.0
 
 # Run Artemis
 def run(**kwargs):
-    logger.debug("Runnning test " + __name__)
+    logger.debug("Running test " + __name__)
     arguments = [
         "parthenon/job/problem_id=" + _file_id,
         "parthenon/time/ncycle_out=10000",

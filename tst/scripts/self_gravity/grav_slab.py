@@ -38,7 +38,7 @@ _ref_errors = [
 
 # Run Artemis
 def run(**kwargs):
-    logger.debug("Runnning test " + __name__)
+    logger.debug("Running test " + __name__)
     for res in (16, 32):
         args = [
             "parthenon/job/problem_id=" + _file_id,

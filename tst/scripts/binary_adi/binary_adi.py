@@ -43,7 +43,7 @@ _de_switch = [0.2, 1.0]
 
 # Run Artemis
 def run(**kwargs):
-    logger.debug("Runnning test " + __name__)
+    logger.debug("Running test " + __name__)
     args = [
         "parthenon/time/tlim={:.16f}".format(2.0 * np.pi),
     ]

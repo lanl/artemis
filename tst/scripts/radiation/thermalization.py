@@ -58,7 +58,7 @@ _thr = 5.0e-3
 
 # Run Artemis
 def run(**kwargs):
-    logger.debug("Runnning test " + __name__)
+    logger.debug("Running test " + __name__)
     for fid in _file_ids:
         arguments = [
             "parthenon/job/problem_id=" + fid,

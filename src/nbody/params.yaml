@@ -121,7 +121,7 @@ nbody:
       beta:
         _type: Real
         _default: 0.0
-        _description: "The rate at which tangential momentum is removed. Normal ranges are betwen 0 and &gamma;. Torque-free sinks have &beta;=0."
+        _description: "The rate at which tangential momentum is removed. Normal ranges are between 0 and &gamma;. Torque-free sinks have &beta;=0."
     initialize:
       _type: node
       _description: "Parameters controlling the initialization of this particle"

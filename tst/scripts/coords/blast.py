@@ -83,7 +83,7 @@ _args["sph"] = [
 
 # Run Artemis
 def run(**kwargs):
-    logger.debug("Runnning test " + __name__)
+    logger.debug("Running test " + __name__)
     for g in _geom:
         for rv in _recon:
             for fv in _flux:

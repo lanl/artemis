@@ -38,7 +38,7 @@ _file_id = "ssheet"
 
 # Run Artemis
 def run(**kwargs):
-    logger.debug("Runnning test " + __name__)
+    logger.debug("Running test " + __name__)
     arguments = [
         "parthenon/job/problem_id=" + _file_id,
         "parthenon/time/tlim={:.16f}".format(2.0 * np.pi),

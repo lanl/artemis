@@ -48,7 +48,7 @@ def run(**kwargs):
 
     sig2 = 2.0 * _nu * _t0
     for d in _nd:
-        logger.debug("Runnning test " + __name__)
+        logger.debug("Running test " + __name__)
         arguments = [
             "parthenon/job/problem_id={}_{:d}d".format(_file_id, d),
             "physics/viscosity=true",

@@ -168,6 +168,6 @@ if __name__ == "__main__":
             update_status(
                 commit_sha,
                 "failure",
-                "SLURM job submission didn't complete sucessfully",
+                "SLURM job submission didn't complete successfully",
                 context,
             )

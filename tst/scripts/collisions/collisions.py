@@ -36,7 +36,7 @@ _file_id = "collisions"
 
 # Run Artemis
 def run(**kwargs):
-    logger.debug("Runnning test " + __name__)
+    logger.debug("Running test " + __name__)
     arguments = [
         "parthenon/job/problem_id={}_{:d}".format(_file_id, _nranks),
         "nbody/planets/input_file="

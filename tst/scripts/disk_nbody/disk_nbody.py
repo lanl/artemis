@@ -43,7 +43,7 @@ _tol = 5e-3
 
 # Run Artemis
 def run(**kwargs):
-    logger.debug("Runnning test " + __name__)
+    logger.debug("Running test " + __name__)
     arguments = [
         "parthenon/time/nlim=5",
     ]
